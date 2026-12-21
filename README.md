@@ -1,2 +1,11 @@
-# CS340-Portfolio
-CS 340 Client/Server Development portfolio and Grazioso Salvare rescue dashboard.
+## Project Two Reflection
+
+### How do you write programs that are maintainable, readable, and adaptable?
+I write maintainable, readable, and adaptable programs by separating responsibilities into modular components, using clear naming conventions, and adding comments where needed. For example, building the `AnimalShelter` CRUD module in Project One as its own reusable Python class made it much easier to connect the dashboard widgets to MongoDB in Project Two. The main advantage of this approach is that database logic stays separate from the user interface, so if a query, credential, or database structure changes later, I only have to update the CRUD module rather than rewriting the entire dashboard. In the future, I can reuse this same `CRUD_Python_Module.py` pattern in other Python projects that need to connect to MongoDB simply by updating the database, collection, and query parameters.
+
+### How do you approach a problem as a computer scientist?
+As a computer scientist, I break a large request down into smaller, manageable parts before writing code. For Grazioso Salvare, I started by reviewing the client's rescue-type criteria (breed, sex, and training age) and mapping those directly to MongoDB queries inside my CRUD module, then built the Dash layout and callbacks one piece at a time—first the data table, then the pie chart, and finally the Leaflet map. This differed from earlier course assignments because it required connecting multiple layers of a full-stack application (database, backend logic, and interactive front end) rather than writing a single standalone script. In the future, I would continue using this modular, step-by-step approach along with thorough testing and defensive error handling when building databases for other clients.
+
+### What do computer scientists do, and why does it matter?
+Computer scientists design, build, and maintain software systems that turn raw data into reliable, easy-to-use tools that solve real-world problems. This matters because most organizations collect large amounts of data that are difficult to act on without the right tools. On a project like Grazioso Salvare's, an interactive dashboard helps the organization quickly filter thousands of animal shelter records down to the exact dogs that fit each rescue training category, saving time and reducing manual errors so they can focus on training and saving lives.
+
